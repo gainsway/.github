@@ -5,7 +5,7 @@
       },
     "CHECKS": {
       "regexp": "^(fix|feat|chore|refactor|ci|docs|test)(\\([^A-Z]+\\))?:\\s.*$",
-      "ignoreLabels" : ["dont-check-PRs-with-this-label", "meta"]
+      "ignoreLabels" : ["dont-check-PRs-with-this-label", "meta", "renovate"]
     },
     "MESSAGES": {
       "success": "Success",
